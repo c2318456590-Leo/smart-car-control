@@ -1,0 +1,9 @@
+opencv-python
+numpy
+scipy
+matplotlib
+pillow
+pyserial
+simple_pid
+pyyaml
+psutil

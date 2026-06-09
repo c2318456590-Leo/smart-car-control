@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Virtual Environment
+env/
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+nohup.out
+log_info/logs/
+
+# Binary files
+*.dll
+*.so
+*.bin
+Run.bin
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Workspace
+*.code-workspace
+
+# YAML (except main config)
+*.yaml
+!car_cfg.yaml
