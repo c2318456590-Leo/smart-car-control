@@ -1,6 +1,6 @@
-# carv2_0418 - 智能车控制系统
+# Smart Car Control System
 
-完整的智能车控制系统，包含机械臂控制、视觉识别、车辆控制等模块。
+智能车控制系统，包含机械臂控制、视觉识别、车辆控制等模块。
 
 ## 功能特性
 
@@ -22,14 +22,14 @@ pyserial
 ## 目录结构
 
 ```
-carv2_0418/
+smart-car-control/
 ├── car_cfg.yaml              # 主配置文件
 ├── walk_lane.py              # 车道线行走
 ├── work_start.py             # 主程序入口
 ├── arm/                      # 机械臂控制模块
 │   └── base/
 │       ├── robot_arm.py       # 机械臂控制
-│       ├── robot_gui.py      # 机械臂GUI
+│       ├── robot_gui.py       # 机械臂GUI
 │       └── actions/          # 动作文件
 ├── camera/                   # 相机模块
 ├── vehicle/                  # 车辆控制模块
@@ -47,6 +47,7 @@ carv2_0418/
 ## 使用方法
 
 ```bash
+pip install -r requirements.txt
 python work_start.py
 ```
 
